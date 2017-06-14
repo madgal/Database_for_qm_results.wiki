@@ -13,3 +13,6 @@ get_information.py: can list geometries available for a given element (and vice 
 
 For help in using the files type: 
 ./filename.py --help
+
+
+Additional Functionality is planned: It will be a database for retrieving and adding results generated via qmcpack (including the input files). Also generating qmcpack input using quantum package. 
